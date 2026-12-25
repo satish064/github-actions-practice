@@ -16,8 +16,9 @@ jobs:
         run: echo "Building using Docker
   test:
     runs-on: ubuntu-latest
-    - name: Running test cases
-      run: echo "Testing the app"
+    steps:
+      - name: Running test cases
+        run: echo "Testing the app"
   deoploy:
     runs-on: ubuntu-latest
     steps:
